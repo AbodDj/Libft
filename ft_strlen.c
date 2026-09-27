@@ -12,12 +12,12 @@
 
 #include "libft.h"
 
-int	ft_strlen(char* a)
+int	ft_strlen(char *a)
 {
 	int	i;
 
 	i = 0;
-	while (a[i] != '\n')
+	while (a[i] != '\0')
 	{
 		i++;
 	}

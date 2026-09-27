@@ -12,7 +12,7 @@
 
 #include "libft.h"
 
-void	bzero(void *s, size_t n)
+void	ft_bzero(void *s, size_t n)
 {
 	unsigned char	*z;
 	size_t			i;
@@ -22,6 +22,6 @@ void	bzero(void *s, size_t n)
 	while (i < n)
 	{
 		z[i] = '\0';
+		i++;
 	}
-	return (z);
 }

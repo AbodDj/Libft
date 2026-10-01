@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isprint.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: aaldajan <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: aaldajan <aaldajan@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/09/27 18:26:46 by aaldajan          #+#    #+#             */
-/*   Updated: 2026/09/27 18:29:32 by aaldajan         ###   ########.fr       */
+/*   Created: 2026/10/01 15:05:36 by aaldajan          #+#    #+#             */
+/*   Updated: 2026/10/01 15:42:35 by aaldajan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,6 +15,6 @@
 int	ft_isprint(int c)
 {
 	if (c >= 32 && c <= 126)
-		reutrn (1);
+		return (1);
 	return (0);
 }

@@ -1,6 +1,18 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_split.c                                         :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: aaldajan <aaldajan@student.42amman.com>    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/10/05 21:18:43 by aaldajan          #+#    #+#             */
+/*   Updated: 2026/10/05 22:00:29 by aaldajan         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "libft.h"
 
-static int count_words(char const *s, char c)
+static int	count_words(char const *s, char c)
 {
 	int	i;
 	int	count;
@@ -16,10 +28,11 @@ static int count_words(char const *s, char c)
 		}
 		else if (*s == c)
 			i = 0;
-		s++;	
+		s++;
 	}
 	return (count);
 }
+
 static char	**free_array(char **arr, size_t i)
 {
 	while (i > 0)
@@ -31,35 +44,40 @@ static char	**free_array(char **arr, size_t i)
 	return (NULL);
 }
 
-char	**ft_split(char const *s, char c)
+static char	**fill_split(char **p, char const *s, char c)
 {
-	char 	**p;
 	size_t	i;
 	size_t	start;
 	size_t	end;
 
-	if(!s)
-		return (NULL);
-	p = (char **)malloc(sizeof(char *) * (count_words(s, c) +1));
-	if (!p)
-		return (NULL);
 	i = 0;
 	end = 0;
 	while (s[end])
 	{
-		if (s[end] != c)
-		{
-			start = end;
-			while (s[end] && s[end] != c)
-				end++;
-			p[i] = ft_substr(s, start, end - start);
-			if (!p)
-				return (free_array(p,i));
-			i++;
-		}
-		else
+		while (s[end] && s[end] == c)
 			end++;
+		if (!s[end])
+			break ;
+		start = end;
+		while (s[end] && s[end] != c)
+			end++;
+		p[i] = ft_substr(s, start, end - start);
+		if (!p[i])
+			return (free_array(p, i));
+		i++;
 	}
 	p[i] = NULL;
 	return (p);
+}
+
+char	**ft_split(char const *s, char c)
+{
+	char	**p;
+
+	if (!s)
+		return (NULL);
+	p = (char **)malloc(sizeof(char *) * (count_words(s, c) + 1));
+	if (!p)
+		return (NULL);
+	return (fill_split(p, s, c));
 }

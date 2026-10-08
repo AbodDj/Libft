@@ -11,16 +11,25 @@
 /* ************************************************************************** */
 
 #include "libft.h"
-
+#include <stdio.h>
 void ft_lstadd_front(t_list **lst, t_list *new)
 {
+	if (!lst || !new)
+		return ;
 	new->next = *lst;
 	*lst = new;
 }
-/*int main()
+
+int main()
 {
+
+t_list *head;
 t_list *a;
 t_list *b;
 
-printf("%s",a->next);
-}*/
+a = ft_lstnew("old first");
+head = a;
+b = ft_lstnew("new first");
+ft_lstadd_front(&head,b);
+printf("%s",head->content);
+}

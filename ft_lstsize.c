@@ -17,9 +17,7 @@ unsigned int ft_lstsize(t_list *lst)
 	unsigned int	i;
 
 	i = 0;
-	if (lst == NULL)
-		return (0);
-	while (lst->next != NULL)
+	while (lst)
 	{
 		lst = lst->next;
 		i++;

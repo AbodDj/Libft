@@ -16,7 +16,8 @@
 # include <stddef.h>
 # include <stdlib.h>
 # include <unistd.h>
-
+// this is wrong delete it before eval
+# include <stdio.h>
 int		ft_isalpha(int c);
 size_t	ft_strlen(const char *a);
 int		ft_atoi(const char *nptr);

@@ -6,7 +6,7 @@
 /*   By: aaldajan <aaldajan@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/01 15:28:55 by aaldajan          #+#    #+#             */
-/*   Updated: 2026/10/01 15:49:53 by aaldajan         ###   ########.fr       */
+/*   Updated: 2026/10/12 18:39:22 by aaldajan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 size_t	ft_strlen(const char *a)
 {
-	int	i;
+	size_t	i;
 
 	i = 0;
 	while (a[i] != '\0')

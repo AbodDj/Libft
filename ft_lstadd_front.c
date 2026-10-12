@@ -6,13 +6,13 @@
 /*   By: aaldajan <aaldajan@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/07 16:26:18 by aaldajan          #+#    #+#             */
-/*   Updated: 2026/10/07 17:51:18 by aaldajan         ###   ########.fr       */
+/*   Updated: 2026/10/12 17:32:34 by aaldajan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdio.h>
-void ft_lstadd_front(t_list **lst, t_list *new)
+
+void	ft_lstadd_front(t_list **lst, t_list *new)
 {
 	if (!lst || !new)
 		return ;
@@ -20,7 +20,7 @@ void ft_lstadd_front(t_list **lst, t_list *new)
 	*lst = new;
 }
 
-int main()
+/*int main()
 {
 
 t_list *head;
@@ -32,4 +32,4 @@ head = a;
 b = ft_lstnew("new first");
 ft_lstadd_front(&head,b);
 printf("%s",head->content);
-}
+}*/

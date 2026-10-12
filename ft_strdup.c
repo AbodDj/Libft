@@ -6,7 +6,7 @@
 /*   By: aaldajan <aaldajan@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/01 14:54:51 by aaldajan          #+#    #+#             */
-/*   Updated: 2026/10/01 15:49:02 by aaldajan         ###   ########.fr       */
+/*   Updated: 2026/10/12 18:44:36 by aaldajan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,8 +15,8 @@
 char	*ft_strdup(const char *src)
 {
 	char	*dup;
-	int		len;
-	int		i;
+	size_t		len;
+	size_t		i;
 
 	i = 0;
 	len = ft_strlen(src);

@@ -6,13 +6,13 @@
 /*   By: aaldajan <aaldajan@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/07 17:54:23 by aaldajan          #+#    #+#             */
-/*   Updated: 2026/10/07 18:40:38 by aaldajan         ###   ########.fr       */
+/*   Updated: 2026/10/12 17:35:27 by aaldajan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-unsigned int ft_lstsize(t_list *lst)
+unsigned int	ft_lstsize(t_list *lst)
 {
 	unsigned int	i;
 

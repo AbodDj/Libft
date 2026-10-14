@@ -6,7 +6,7 @@
 /*   By: aaldajan <aaldajan@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/07 18:45:58 by aaldajan          #+#    #+#             */
-/*   Updated: 2026/10/12 17:32:06 by aaldajan         ###   ########.fr       */
+/*   Updated: 2026/10/14 15:41:21 by aaldajan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,3 +26,16 @@ void	ft_lstadd_back(t_list **lst, t_list *new)
 	last = ft_lstlast(*lst);
 	last->next = new;
 }
+/*
+#include <stdio.h>
+int main (){
+	t_list	*a;
+	t_list	*b;
+	t_list	*head;
+	a = ft_lstnew("AA");
+	b = ft_lstnew("BB");
+	head = a;
+	ft_lstadd_back(&head,b);
+	printf("%s",(char *)a->next->content);
+}
+*/
